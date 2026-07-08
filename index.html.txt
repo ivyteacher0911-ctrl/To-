@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gửi Hoàng Thượng 💌</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<div id="envelope" class="envelope">
+
+<div class="cover"></div>
+
+<div class="letter">
+
+<div class="paper">
+
+<h1>💌 Thân gửi: Hoàng thượng</h1>
+
+<p>
+
+Hoàng thượng ơi,
+
+</p>
+
+<p>
+
+Nhận thấy Hoàng thượng làm việc chăm chỉ và bị em bào quá chừng,
+
+</p>
+
+<p>
+
+Em xin kính cẩn nghiêng người dâng lên Hoàng thượng món quà nhỏ của em.
+
+</p>
+
+<p>
+
+Mong Hoàng thượng nhận món quà này với một nụ cười thật tươi nhé! ☺️
+
+</p>
+
+<p>
+
+Và hãy nhớ chăm chỉ làm việc hơn...
+
+</p>
+
+<p class="big">
+
+ĐỂ DẪN EM ĐI ĂN NHÉ 😜
+
+</p>
+
+<hr>
+
+<h3>🎁 Credit</h3>
+
+<p>
+
+Đổi một lần uống nước bằng một lần ăn vú nướng đấy nhé!
+
+</p>
+
+<p class="deal">
+
+Deal xịn đấy!!
+
+</p>
+
+<img src="voucher.jpg" class="voucher">
+
+<div class="sign">
+
+<p>Ký tên</p>
+
+<h2>Cô gái tẻn nhất anh từng gặp 🐾</h2>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="front">
+
+<div class="heart">🤎</div>
+
+<p>Một bức thư đang chờ Hoàng Thượng...</p>
+
+<button id="openBtn">
+
+Mở thư 💌
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

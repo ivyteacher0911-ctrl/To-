@@ -1,0 +1,78 @@
+const envelope = document.getElementById("envelope");
+const openBtn = document.getElementById("openBtn");
+const voucher = document.querySelector(".voucher");
+
+// Mở thư
+openBtn.addEventListener("click", () => {
+envelope.classList.add("open");
+
+// Cuộn thư về đầu
+setTimeout(() => {
+document.querySelector(".paper").scrollTop = 0;
+}, 800);
+});
+
+// Click voucher để phóng to
+voucher.addEventListener("click", () => {
+
+const overlay = document.createElement("div");
+overlay.className = "overlay";
+
+const img = document.createElement("img");
+img.src = voucher.src;
+img.className = "popupImage";
+
+overlay.appendChild(img);
+
+document.body.appendChild(overlay);
+
+overlay.addEventListener("click", () => {
+overlay.remove();
+});
+
+});
+.overlay{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.8);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:999;
+
+animation:fade .3s;
+
+}
+
+.popupImage{
+
+width:90%;
+
+max-width:700px;
+
+border-radius:20px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.5);
+
+}
+
+@keyframes fade{
+
+from{opacity:0;}
+
+to{opacity:1;}
+
+}
